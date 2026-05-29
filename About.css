@@ -1,0 +1,23 @@
+.about{
+  padding:50px;
+  text-align:center;
+}
+
+.about h1{
+  color:#1e3a8a;
+}
+
+.about p{
+  font-size:22px;
+  line-height:35px;
+}
+
+.about ul{
+  list-style:none;
+  margin-top:30px;
+}
+
+.about li{
+  font-size:22px;
+  margin:15px;
+}
